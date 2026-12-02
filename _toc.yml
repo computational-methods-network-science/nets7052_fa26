@@ -48,8 +48,8 @@ chapters:
     title: "Class 19: Machine Learning 2 — Graph ML & GNNs"
   - file: notebooks/class_20_graph_distances/class_20_graph_distances
     title: "Class 20: Network Comparison & Graph Distances"
-#  - file: notebooks/class_21_reconstruction/class_21_reconstruction
-#    title: "Class 21: Network Reconstruction from Dynamics"
+  - file: notebooks/class_21_reconstruction/class_21_reconstruction
+    title: "Class 21: Network Reconstruction from Dynamics"
 #  - file: notebooks/class_22_spatial/class_22_spatial
 #    title: "Class 22: Spatial Data, OSMNX, GeoPandas"
 
